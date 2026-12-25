@@ -364,7 +364,7 @@ class SceneOptimizer:
                 pose_model,
                 X_ind_train[permut],
                 X_ts_train[permut],
-                dino_feature[permut],
+                dino_feature[X_ind_train[permut]],
                 texture_model,
             )
             loss = loss_dict["total"]
